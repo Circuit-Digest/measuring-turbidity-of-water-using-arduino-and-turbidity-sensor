@@ -18,7 +18,7 @@
 ---
 
 ## 🖼️ Main Project Image  
-![Measuring Turbidity of Water using Arduino and Turbidity Sensor](https://circuitdigest.com/microcontroller-projects/measuring-turbidity-of-water-to-determine-water-quality-using-arduino-turbidity-sensor)
+![Measuring Turbidity of Water using Arduino and Turbidity Sensor](https://circuitdigest.com/sites/default/files/projectimage_mic/Measure-Turbidity-of-a-Liquid-using-Arduino.jpg)
 
 ---
 
